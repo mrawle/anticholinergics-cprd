@@ -1,7 +1,8 @@
 # CPRD ANTICHOLINERGIC MEDICATION ANALYSES
 Python, Stata &amp; R Code for CPRD analyses on anticholinergic medications.
 
-Consists of multiple files:
+**Consists of multiple files:
+**
 
 Drug cleaning pipeline for CPRD (Python & Stata)
    -
