@@ -3,7 +3,6 @@ Python, Stata &amp; R Code for CPRD analyses on anticholinergic medications.
 
 **Consists of multiple files:
 **
-
 Drug cleaning pipeline for CPRD (Python & Stata)
    -
    - Run Python Loops ACBS_ARS_AURUM_Filtering & ACBS_ARS_GOLD_Filtering
