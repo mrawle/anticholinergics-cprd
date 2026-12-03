@@ -27,7 +27,8 @@ Delirium diagnosis for CPRD (Python & Stata)
 
 Eligibility for CPRD / HES (Python)
    -
-   - Run Python Code for Gold & Aurum
+   _Note these eligibility thresholds require HES and ONS data. Gold eligibility relaxed to not include UTS so it is comparible with CPRD Aurum_
+   - Run Python Code eligibility-dates-aurum & eligibility-dates-gold-relaxed
 
 Descriptive analysis, tables and graphs (Stata & R)
    -
