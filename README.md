@@ -16,30 +16,39 @@ Electonic frailty index 2 calculation for CPRD (Python & Stata)
    - Run Python Loops eFI2_aurum_filtering-checkpoint & eFI2_gold_filtering-checkpoint
    - Run Stata Loops for efi2-polypharmacy-aurum-certdementia & efi2-polypharmacy-gold-certdementia
    - Run Stata Loops for efi2-master-aurum-certdementia & efi2-master-gold-certdementia
+     
    
 Dementia diagnosis for CPRD (Python & Stata)
    -
-   - 
+   - Run Python Loops dementia-diagnosis-aurum & dementia-diagnosis-gold
+   - Run Stata Code combine_validate_dementia_aurum & combine_validate_dementia_gold
+     
    
 Delirium diagnosis for CPRD (Python & Stata)
    -
-   - 
+   - Run Python Loops delirium-diagnosis-aurum-checkpoint & delirium-diagnosis-gold-checkpoint
+   - Run Stata Code combine_validate_delirium_aurum & combine_validate_delirium_gold
+     
 
 Eligibility for CPRD / HES (Python)
    -
    _Note these eligibility thresholds require HES and ONS data. Gold eligibility relaxed to not include UTS so it is comparible with CPRD Aurum_
    - Run Python Code eligibility-dates-aurum & eligibility-dates-gold-relaxed
+     
 
 Descriptive analysis, tables and graphs (Stata & R)
    -
-   - 
+   - Run
+     
    
 Case-control analysis, dementia and anticholinergics (Stata & R)
    -
-   - 
+   - Run
+     
    
 Case-control analysis, delirium and anticholinergics (Stata & R)
    -
-   - 
+   - Run
+     
    
 
