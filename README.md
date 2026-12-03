@@ -36,9 +36,9 @@ Eligibility for CPRD / HES (Python)
    - Run Python Code eligibility-dates-aurum & eligibility-dates-gold-relaxed
      
 
-Descriptive analysis, tables and graphs (Stata & R)
+Descriptive analysis, tables and graphs (Python, Stata & R)
    -
-   - Run
+   - Run Python Code 1to1match (to create control group)
      
    
 Case-control analysis, dementia and anticholinergics (Python, Stata & R)
