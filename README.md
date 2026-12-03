@@ -12,7 +12,10 @@ Drug cleaning pipeline for CPRD (Python & Stata)
      
 Electonic frailty index 2 calculation for CPRD (Python & Stata)
    -
-   - 
+   _Note this is set to calculate from X years before the dementia index date, but alternatively can be formatted to calculate from another date of the users choosing_
+   - Run Python Loops eFI2_aurum_filtering-checkpoint & eFI2_gold_filtering-checkpoint
+   - Run Stata Loops for efi2-polypharmacy-aurum-certdementia & efi2-polypharmacy-gold-certdementia
+   - Run Stata Loops for efi2-master-aurum-certdementia & efi2-master-gold-certdementia
    
 Dementia diagnosis for CPRD (Python & Stata)
    -
