@@ -41,12 +41,12 @@ Descriptive analysis, tables and graphs (Stata & R)
    - Run
      
    
-Case-control analysis, dementia and anticholinergics (Stata & R)
+Case-control analysis, dementia and anticholinergics (Python, Stata & R)
    -
    - Run
      
    
-Case-control analysis, delirium and anticholinergics (Stata & R)
+Case-control analysis, delirium and anticholinergics (Python, Stata & R)
    -
    - Run
      
