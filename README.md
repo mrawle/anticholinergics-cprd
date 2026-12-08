@@ -39,6 +39,8 @@ Eligibility for CPRD / HES (Python)
 Descriptive analysis, tables and graphs (Python, Stata & R)
    -
    - Run Python Code 1to1match (to create control group)
+   - Run Stata Code descriptives_building_cohort.do, note this should be changed to capture appropriate periods for sensitivity analyses
+   - Run R files for alluvials, bar charts and margins plots (required modules noted in script)
      
    
 Case-control analysis, dementia and anticholinergics (Python, Stata & R)
