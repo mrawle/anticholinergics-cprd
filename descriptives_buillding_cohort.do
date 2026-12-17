@@ -257,28 +257,28 @@ replace timegroup=1 if demcert_index < td(01jan2011)
 *Group DDDs pre and post diagnosis by ACBS and ARS
 gen pre_ddd_acbs_group = 0
 replace pre_ddd_acbs_group = 1 if pre_ddd_acbs <= 90 & pre_ddd_acbs != 0
-replace pre_ddd_acbs_group = 2 if pre_ddd_acbs >= 91 & pre_ddd_acbs <= 275
-replace pre_ddd_acbs_group = 3 if pre_ddd_acbs >= 276 & pre_ddd_acbs <= 550
-replace pre_ddd_acbs_group = 4 if pre_ddd_acbs >= 551
+replace pre_ddd_acbs_group = 2 if pre_ddd_acbs > 90 & pre_ddd_acbs <= 275
+replace pre_ddd_acbs_group = 3 if pre_ddd_acbs > 275 & pre_ddd_acbs <= 550
+replace pre_ddd_acbs_group = 4 if pre_ddd_acbs > 550
 
 gen post_ddd_acbs_group = 0
 replace post_ddd_acbs_group = 1 if post_ddd_acbs <= 90 & post_ddd_acbs != 0
-replace post_ddd_acbs_group = 2 if post_ddd_acbs >= 91 & post_ddd_acbs <= 275
-replace post_ddd_acbs_group = 3 if post_ddd_acbs >= 276 & post_ddd_acbs <= 550
-replace post_ddd_acbs_group = 4 if post_ddd_acbs >= 551
+replace post_ddd_acbs_group = 2 if post_ddd_acbs > 90 & post_ddd_acbs <= 275
+replace post_ddd_acbs_group = 3 if post_ddd_acbs > 275 & post_ddd_acbs <= 550
+replace post_ddd_acbs_group = 4 if post_ddd_acbs > 550
 
 *The same for strength three drugs only
 gen pre_ddd_acbs_group3 = 0
 replace pre_ddd_acbs_group3 = 1 if pre_ddd_acbs3 <= 90 & pre_ddd_acbs3 != 0
-replace pre_ddd_acbs_group3 = 2 if pre_ddd_acbs3 >= 91 & pre_ddd_acbs3 <= 275
-replace pre_ddd_acbs_group3 = 3 if pre_ddd_acbs3 >= 276 & pre_ddd_acbs3 <= 550
-replace pre_ddd_acbs_group3 = 4 if pre_ddd_acbs3 >= 551
+replace pre_ddd_acbs_group3 = 2 if pre_ddd_acbs3 > 90 & pre_ddd_acbs3 <= 275
+replace pre_ddd_acbs_group3 = 3 if pre_ddd_acbs3 > 275 & pre_ddd_acbs3 <= 550
+replace pre_ddd_acbs_group3 = 4 if pre_ddd_acbs3 > 550
 
 gen post_ddd_acbs_group3 = 0
 replace post_ddd_acbs_group3 = 1 if post_ddd_acbs3 <= 90 & post_ddd_acbs3 != 0
-replace post_ddd_acbs_group3 = 2 if post_ddd_acbs3 >= 91 & post_ddd_acbs3 <= 275
-replace post_ddd_acbs_group3 = 3 if post_ddd_acbs3 >= 276 & post_ddd_acbs3 <= 550
-replace post_ddd_acbs_group3 = 4 if post_ddd_acbs3 >= 551
+replace post_ddd_acbs_group3 = 2 if post_ddd_acbs3 > 90 & post_ddd_acbs3 <= 275
+replace post_ddd_acbs_group3 = 3 if post_ddd_acbs3 > 275 & post_ddd_acbs3 <= 550
+replace post_ddd_acbs_group3 = 4 if post_ddd_acbs3 > 550
 
 *Generate tables of drug use by ACBS / ARS value and category (no use, 1-2, 3+ exposure)
 bysort patid: egen pre_acbs = total(cond(period==1 & acbs==1, acbs_val, 0))
